@@ -44,26 +44,49 @@
 
 ## 🖼️ Screenshots
 
+### Home & Navigation
 <p align="center">
-  <img src="docs/screenshots/Cover.png" alt="App Cover" width="100%" />
+  <img src="docs/screenshots/home.png" alt="Home Screen" width="45%" />
+  <br />
+  <sub><b>Main Application Home & Feed</b></sub>
 </p>
 
-### Authentication & Onboarding
+### Authentication
 <p align="center">
-  <img src="docs/screenshots/Auth.png" alt="Auth Screens" width="100%" /><br />
-  <sub><b>Secure Login & Registration Flows</b></sub>
+  <img src="docs/screenshots/login.png" alt="Login Screen" width="45%" />
+  <img src="docs/screenshots/signUp.png" alt="Sign Up Screen" width="45%" />
+  <br />
+  <sub><b>Login & Registration Flows</b></sub>
 </p>
 
-### Chat & Messaging
+### Users & Connections
 <p align="center">
-  <img src="docs/screenshots/Chat.png" alt="Chat Screens" width="100%" /><br />
-  <sub><b>Real-Time Messaging & Chat Rooms</b></sub>
+  <img src="docs/screenshots/users.png" alt="Users Screen" width="45%" />
+  <img src="docs/screenshots/friend.png" alt="Friend Profile" width="45%" />
+  <br />
+  <sub><b>User Discovery & Friend Profiles</b></sub>
 </p>
 
-### Stories & Profiles
+### Real-Time Chat
 <p align="center">
-  <img src="docs/screenshots/Stories.png" alt="Stories & Profile" width="100%" /><br />
-  <sub><b>Interactive Stories & User Profile Management</b></sub>
+  <img src="docs/screenshots/chat.png" alt="Chat Screen" width="45%" />
+  <br />
+  <sub><b>Instant Messaging & Chat Room</b></sub>
+</p>
+
+### Stories & Viewers
+<p align="center">
+  <img src="docs/screenshots/stories.png" alt="Stories Feed" width="48%" />
+  <img src="docs/screenshots/openedStory.png" alt="Opened Story" width="48%" />
+  <br />
+  <sub><b>Stories Feed & Immersive Story Viewer</b></sub>
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/myStory.png" alt="My Story" width="48%" />
+  <img src="docs/screenshots/storyViewers.png" alt="Story Viewers" width="48%" />
+  <br />
+  <sub><b>Personal Story Management & View Tracking</b></sub>
 </p>
 
 ---
